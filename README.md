@@ -29,7 +29,7 @@ You need Python 3. It was developed and tested on **Python 3.15.3** (Windows).
 Windows (Command Prompt):
 
 ```
-git clone <this repository>
+git clone git clone https://github.com/debasmita-chatterjee-1212/f1-lap-dashboard.git
 cd f1-lap-dashboard
 python -m venv .venv
 .venv\Scripts\activate
@@ -40,7 +40,7 @@ python app.py
 macOS or Linux:
 
 ```
-git clone <this repository>
+git clone git clone https://github.com/debasmita-chatterjee-1212/f1-lap-dashboard.git
 cd f1-lap-dashboard
 python3 -m venv .venv
 . .venv/bin/activate
