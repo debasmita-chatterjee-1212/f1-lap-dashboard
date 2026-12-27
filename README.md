@@ -24,7 +24,7 @@ official result. Turn names are the official ones.*
 
 ## Run it
 
-You need Python 3. It was developed and tested on **Python 3.15.3** (Windows); the automated tests were also run on 3.13.
+You need Python 3. It was developed and tested on **Python 3.15.3** (Windows).
 
 Windows (Command Prompt):
 
