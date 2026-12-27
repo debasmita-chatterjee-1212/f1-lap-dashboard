@@ -1,5 +1,7 @@
 # F1 lap comparison dashboard
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/debasmita-chatterjee-1212/f1-lap-dashboard)
+
 Pick any two laps from any session since 2023 and see **where on the track one driver gained time**, how their
 speeds and braking points differ, and how the gap builds up corner by corner. It runs on your own computer
 and uses the free [OpenF1](https://openf1.org) API: no account, no API key.
@@ -21,6 +23,16 @@ official result. Turn names are the official ones.*
   (the fastest clean lap after minute 45, which picks out Q3), `before:30`, or a plain lap number.
 - **Cross-check against the official sector times**, so you can see how far to trust the map.
 - A comparison can be shared as a link (the address bar holds the selection).
+
+## Try it in your browser (no install)
+
+Click the **Open in GitHub Codespaces** badge at the top. You need a free GitHub account. GitHub builds a small
+cloud machine from `.devcontainer/`, installs the requirements and starts the dashboard, which opens in a
+preview tab. The first start takes a few minutes. If the preview does not open by itself, open the **Ports**
+tab and click the globe icon next to port 5000.
+
+Codespaces usage counts against the visitor's own GitHub account, not
+against mine. Stop the codespace when you are done.
 
 ## Run it
 
