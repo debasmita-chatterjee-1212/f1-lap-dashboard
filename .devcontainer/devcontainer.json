@@ -1,0 +1,22 @@
+{
+  "name": "F1 lap comparison dashboard",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13-bookworm",
+  "postCreateCommand": "pip install -r requirements.txt fastf1",
+  "postAttachCommand": "sh .devcontainer/start.sh",
+  "forwardPorts": [
+    5000
+  ],
+  "portsAttributes": {
+    "5000": {
+      "label": "F1 lap dashboard",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
