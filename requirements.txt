@@ -1,0 +1,12 @@
+# Needed to run the dashboard and the command-line tools
+flask>=3.0
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+
+# Optional: official turn names (T1, T2, ...). Fetched live from MultiViewer's circuit data through FastF1.
+# fastf1
+
+# Optional: only for tests/test_browser.py
+# playwright

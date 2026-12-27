@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+# downloaded OpenF1 answers (can be large; rebuilt on demand)
+cache/
+
+# files the command-line tools write into the working folder
+/*.png
+/*.csv
